@@ -2,7 +2,7 @@ Prototipo no oficial de rediseño del sitio de Boca del Cielo (Guadalajara). No 
 
 # Rediseño de Boca del Cielo
 
-Versión publicada (demostración, sin contacto real): https://andre-bhp.github.io/Arleth/
+Versión publicada (demostración, sin contacto real): https://andre-bhp.github.io/Boca/
 
 | Carpeta | Contenido |
 |---|---|
