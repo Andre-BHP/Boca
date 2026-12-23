@@ -100,7 +100,7 @@
                 }
               ],
               "outputHashing": "all",
-              "baseHref": "/Arleth/",
+              "baseHref": "/Boca/",
               "fileReplacements": [
                 {
                   "replace": "src/entornos/entorno.ts",

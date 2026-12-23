@@ -7,7 +7,7 @@ const raiz = process.argv[2] ?? 'dist/pages/browser';
 const leer = (f) => fs.readFileSync(path.join(raiz, f), 'utf8');
 const escribir = (f, t) => fs.writeFileSync(path.join(raiz, f), t);
 
-// 1. El CSS crítico en línea sale con rutas absolutas (/media/...) que ignoran la base /Arleth/.
+// 1. El CSS crítico en línea sale con rutas absolutas (/media/...) que ignoran la base /Boca/.
 const paginas = ['index.html', 'menu/index.html', 'index.csr.html'];
 for (const f of paginas) {
   if (!fs.existsSync(path.join(raiz, f))) continue;

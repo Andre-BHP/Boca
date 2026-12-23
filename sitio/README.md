@@ -11,7 +11,7 @@ Prototipo no oficial de rediseño para el restaurante Boca del Cielo (Morelos 15
 | Aviso | En el pie | Franja fija arriba en todas las páginas y en el pie |
 | Buscadores | Indexable, con schema.org `Restaurant` y `Menu` | `noindex, nofollow`, `robots.txt` con `Disallow: /`, sin JSON-LD ni sitemap |
 
-La bandera vive en `src/entornos/entorno.ts` (`modoDemo`) y los números en `src/entornos/numeros.ts`; la configuración `pages` de `angular.json` los reemplaza por `entorno.pages.ts` y `numeros.pages.ts`. `scripts/preparar-pages.mjs` corrige las rutas del CSS en línea para la base `/Arleth/`, crea `404.html` y `.nojekyll`, y falla si encuentra un número o correo real.
+La bandera vive en `src/entornos/entorno.ts` (`modoDemo`) y los números en `src/entornos/numeros.ts`; la configuración `pages` de `angular.json` los reemplaza por `entorno.pages.ts` y `numeros.pages.ts`. `scripts/preparar-pages.mjs` corrige las rutas del CSS en línea para la base `/Boca/`, crea `404.html` y `.nojekyll`, y falla si encuentra un número o correo real.
 
 ## Correr
 
